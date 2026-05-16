@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 蜜雪冰城</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="../index.html" class="logo-text">
+                蜜雪冰城
+                <span>MIXUE</span>
+            </a>
+            <nav class="nav-links">
+                <a href="../index.html">首页</a>
+                <a href="about.html">关于我们</a>
+                <a href="menu.html">美味菜单</a>
+                <a href="stores.html">门店列表</a>
+                <a href="contact.html" class="active">联系我们</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>联系我们</h1>
+        </div>
+    </div>
+
+    <section class="container">
+        <div style="display: flex; gap: 3rem; flex-wrap: wrap;">
+            <!-- 联系信息 -->
+            <div style="flex: 1; min-width: 300px;">
+                <h2 style="color: var(--primary-red); margin-bottom: 2rem;">总部信息</h2>
+                <div style="margin-bottom: 2rem;">
+                    <h3><i class="fas fa-map-marker-alt" style="color: var(--primary-red); width: 30px;"></i> 地址</h3>
+                    <p>中国河南省郑州市冰城路555号</p>
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <h3><i class="fas fa-phone" style="color: var(--primary-red); width: 30px;"></i> 电话</h3>
+                    <p>服务热线: 400-000-0000</p>
+                    <p>加盟热线: 400-000-8888</p>
+                </div>
+                <div style="margin-bottom: 2rem;">
+                    <h3><i class="fas fa-envelope" style="color: var(--primary-red); width: 30px;"></i> 邮箱</h3>
+                    <p>info@mixue.com</p>
+                    <p>support@mixue.com</p>
+                </div>
+                <div>
+                     <h3><i class="fas fa-share-alt" style="color: var(--primary-red); width: 30px;"></i> 关注我们</h3>
+                     <div style="margin-top: 1rem; display: flex; gap: 1rem;">
+                         <a href="#" style="background: var(--primary-red); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center;"><i class="fab fa-weixin"></i></a>
+                         <a href="#" style="background: var(--primary-red); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center;"><i class="fab fa-weibo"></i></a>
+                         <a href="#" style="background: var(--primary-red); color: white; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center;"><i class="fab fa-instagram"></i></a>
+                     </div>
+                </div>
+            </div>
+
+            <!-- 联系表单 -->
+            <div style="flex: 1; min-width: 300px; background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow);">
+                <h2 style="margin-bottom: 1.5rem;">给我们留言</h2>
+                <form id="contactForm" style="display: grid; gap: 1rem;">
+                    <div style="display: grid; gap: 0.5rem;">
+                        <label>姓名 <span style="color: red;">*</span></label>
+                        <input type="text" id="name" required style="padding: 0.8rem; border: 1px solid #ccc; border-radius: 6px;">
+                    </div>
+                    <div style="display: grid; gap: 0.5rem;">
+                        <label>电子邮箱 <span style="color: red;">*</span></label>
+                        <input type="email" id="email" required style="padding: 0.8rem; border: 1px solid #ccc; border-radius: 6px;">
+                    </div>
+                    <div style="display: grid; gap: 0.5rem;">
+                        <label>主题</label>
+                        <select id="subject" style="padding: 0.8rem; border: 1px solid #ccc; border-radius: 6px;">
+                            <option>一般咨询</option>
+                            <option>意见反馈</option>
+                            <option>投诉建议</option>
+                            <option>其他</option>
+                        </select>
+                    </div>
+                    <div style="display: grid; gap: 0.5rem;">
+                        <label>留言内容 <span style="color: red;">*</span></label>
+                        <textarea id="message" required rows="5" style="padding: 0.8rem; border: 1px solid #ccc; border-radius: 6px;"></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="border: none; cursor: pointer; font-size: 1.1rem; width: 100%;">发送留言</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Basic validation is handled by HTML5 'required' attributes
+            // logic here runs only if form is valid
+            
+            const name = document.getElementById('name').value;
+            alert('感谢您的留言，' + name + '！我们会尽快联系您。');
+            this.reset();
+        });
+    </script>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>蜜雪冰城</h3>
+                <p>你爱我，我爱你，<br>蜜雪冰城甜蜜蜜。</p>
+            </div>
+            <div class="footer-col">
+                 <h3>快速链接</h3>
+                <a href="../index.html">首页</a>
+                <a href="about.html">关于我们</a>
+                <a href="menu.html">美味菜单</a>
+                <a href="franchise.html">加盟合作</a>
+            </div>
+            <div class="footer-col">
+                <h3>产品系列</h3>
+                <a href="ice_cream.html">冰淇淋</a>
+                <a href="fruit_tea.html">果茶</a>
+                <a href="milk_tea.html">奶茶</a>
+            </div>
+            <div class="footer-col">
+                <h3>联系方式</h3>
+                <p>邮箱: info@mixue.com</p>
+                <p>电话: 400-000-0000</p>
+            </div>
+        </div>
+        <div style="text-align: center; padding-top: 2rem; border-top: 1px solid #555; margin-top: 2rem;">
+            <p>&copy; 2024 蜜雪冰城股份有限公司 版权所有。</p>
+        </div>
+    </footer>
+
+</body>
+</html>
